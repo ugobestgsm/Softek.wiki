@@ -1,0 +1,1 @@
+The Goal is to aim high, to bring out hidden potentials in you.
